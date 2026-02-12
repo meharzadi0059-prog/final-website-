@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Tools Directory</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>AI Directory</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>Explore 100+ AI Tools</h1>
+</header>
+
+<div class="search-box">
+    <div class="categories">
+    <button onclick="filterCategory('All')" class="active">All</button>
+    <button onclick="filterCategory('Writing')">Writing</button>
+    <button onclick="filterCategory('Image')">Image</button>
+    <button onclick="filterCategory('Video')">Video</button>
+    <button onclick="filterCategory('Productivity')">Productivity</button>
+</div>
+
+    <input type="text" id="searchInput" placeholder="Search AI tools...">
+    <button onclick="searchTools()">Search</button>
+</div>
+
+<section class="container" id="toolsContainer"></section>
+
+<div class="pagination" id="pagination"></div>
+
+<footer>
+    © 2026 AI Tools Directory
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
